@@ -84,6 +84,9 @@ en el taller, aprende a usar el instrumento en <a href="../html/leer-el-calibre.
 <p>La rosca de la boca de la botella debe medir <strong>52,00 mm</strong>. La empresa acepta
 las botellas cuya rosca mide entre <strong>51,80 y 52,20 mm</strong>: si es más gruesa, el
 tapón no entra; si es más fina, el tapón queda flojo y pierde agua.</p>
+<p>Esa medida que se busca, 52,00 mm, es el <strong>valor nominal</strong>. El margen que se acepta a su alrededor, de 51,80 a 52,20 mm, es la <strong>tolerancia</strong>: la fija quien diseña el producto, según lo que necesita para funcionar. Una botella cuya rosca cae dentro de la tolerancia es <strong>conforme</strong>; si se sale, es no conforme.</p>
+<p>Para saber si una rosca es conforme hay que medirla con un instrumento capaz de apreciar diferencias bastante pequeñas. El cambio más pequeño que puede mostrar un instrumento es su <strong>resolución</strong>, y depende del instrumento, no del producto: el calibre del taller aprecia 0,05 mm, así que con él no se puede distinguir una rosca de 52,00 mm de otra de 52,02 mm.</p>
+<p>Cuando una máquina fabrica muchas roscas, importan dos cosas distintas. La <strong>exactitud</strong> es lo cerca que salen las medidas del valor que se busca, 52,00 mm. La <strong>precisión</strong> es lo parecidas que salen entre sí; lo contrario de la precisión es la <strong>dispersión</strong>. Una máquina puede hacer roscas casi iguales, de 52,30, 52,35 y 52,30 mm, y aun así fabricarlas todas mal: es precisa, pero no exacta, porque apunta a un valor desplazado. El recuadro reúne estas palabras para repasarlas, y la figura de debajo muestra la diferencia entre exactitud y precisión con otra pieza, de 100,0 mm y tolerancia de 98,0 a 102,0 mm.</p>
 <div class="marco marco-nota"><p class="marco-titulo">Palabras nuevas</p><dl class="palabras"><dt>Valor nominal</dt><dd>La medida que se busca. <em>52,00 mm.</em></dd><dt>Tolerancia</dt><dd>Cuánto se acepta que la medida se aparte del nominal. Se da con un mínimo y un máximo. <em>De 51,80 a 52,20 mm: 0,40 mm de ancho.</em></dd><dt>Conforme</dt><dd>Una pieza cuya medida está dentro de la tolerancia. La que se sale es <em>no conforme</em>.</dd><dt>Resolución</dt><dd>El cambio más pequeño que puede mostrar el instrumento. <em>El calibre del taller: 0,05 mm. El micrómetro (otro instrumento, para piezas pequeñas): 0,01 mm.</em></dd><dt>Exactitud y precisión</dt><dd>Exactitud: lo cerca que están las medidas del valor de verdad. Precisión: lo cerca que están unas medidas de otras cuando se repiten. Lo contrario de precisión es <em>dispersión</em>.</dd></dl></div>
 <p style="text-align:center"><img src="../content/resources/metrologia.svg" alt="Medidas precisas y exactas frente a medidas precisas pero desplazadas, con la banda de tolerancia" style="max-width:900px;width:100%;height:auto"><a class="ampliar-fig" href="../content/resources/metrologia.svg" target="_blank" rel="noopener" style="display:block;width:max-content;margin:.25rem auto .75rem;font-size:.85em">Ampliar</a></p>
 <p>Arriba, las medidas están juntas y en el centro: el proceso es <strong>preciso y
@@ -103,7 +106,14 @@ y fabrica piezas fuera de tolerancia.</p>
     si es más; <em>demasiada</em> si es mayor que el ancho entero.</li>
     <li><strong>Lote:</strong> se <strong>acepta</strong> si todas son conformes y hay poca
     dispersión; se <strong>revisa</strong> (se miden todas y se ajusta la máquina) si alguna no es
-    conforme o hay mucha dispersión; se <strong>rechaza</strong> si 3 o más de 5 no son conformes.</li>
+    conforme o hay mucha dispersión; se <strong>rechaza</strong> si 3 o más de 5 no son conformes.
+    Si se cumplen a la vez la regla de revisar y la de rechazar, manda la más dura: con 3 o más de 5
+    no conformes, el lote se rechaza.</li>
+    <li><strong>Máquina:</strong> la media y el rango dicen qué le pasa. Si el proceso no está
+    centrado, la máquina apunta a un valor desplazado: se ajusta para acercar la media al nominal.
+    Si hay mucha dispersión, la máquina no repite bien: se ajusta y se busca por qué cada pieza sale
+    distinta (holguras, desgaste, material) para que varíe menos. Si está centrado y con poca
+    dispersión, la máquina se deja como está.</li>
     <li><strong>Instrumento suficiente:</strong> su resolución es como mucho 1/4 del ancho de la
     tolerancia (en la industria se busca 1/10). El calibre de 0,05 mm sirve para tolerancias de
     0,20 mm de ancho o más.</li>
@@ -145,6 +155,7 @@ y fabrica piezas fuera de tolerancia.</p>
 <p style="text-align:center"><img src="../content/resources/trazabilidad_escalera.svg" alt="Escalera de trazabilidad: calibre del taller, patrón del laboratorio, laboratorio acreditado y patrón nacional" style="max-width:900px;width:100%;height:auto"><a class="ampliar-fig" href="../content/resources/trazabilidad_escalera.svg" target="_blank" rel="noopener" style="display:block;width:max-content;margin:.25rem auto .75rem;font-size:.85em">Ampliar</a></p>
 
 <h2>Un plan de medida, resuelto</h2>
+<p>Un <strong>plan de medida</strong> dice cómo se van a medir las características que más importan de un producto, para que cualquiera mida igual y se pueda fiar del resultado. La tabla lo hace con dos características de la botella: cada fila responde a una pregunta (qué se mide, con qué tolerancia, con qué instrumento, cómo, cuántas veces, qué se hace si no cumple y por qué nos fiamos del instrumento). Es el modelo del apartado 5.</p>
 <div class="ejemplo"><p class="ejemplo-titulo">Plan de medida de la botella</p>
 <div class="tabla-scroll"><table class="tabla-datos">
   <thead><tr><th></th><th>Característica 1</th><th>Característica 2</th></tr></thead>
