@@ -1181,7 +1181,6 @@ var $eXeRelaciona = {
             dragThreshold = 5;
 
         this.touchStartHandler = function (e) {
-            e.preventDefault();
             if (
                 !mOptions.gameStarted ||
                 mOptions.gameOver ||
@@ -1196,6 +1195,7 @@ var $eXeRelaciona = {
 
             if (touchedWord.length === 0) return;
 
+            e.preventDefault();
             mOptions.targetWord = touchedWord;
 
             if (mOptions.targetWord.hasClass('RLCP-Connected')) {
@@ -1263,7 +1263,6 @@ var $eXeRelaciona = {
         };
 
         this.touchEndHandler = function (e) {
-            e.preventDefault();
             if (
                 !mOptions.gameStarted ||
                 mOptions.gameOver ||
@@ -1273,6 +1272,7 @@ var $eXeRelaciona = {
             ) {
                 return;
             }
+            e.preventDefault();
             const touch = e.changedTouches[0],
                 definitionDiv = $(
                     document.elementFromPoint(touch.clientX, touch.clientY)
